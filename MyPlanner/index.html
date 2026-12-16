@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Planner | Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>My Planner.</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#targets">My Targets</a>
+            <a href="#schedule">Daily Schedule</a>
+            <a href="#notes">My Notes</a>
+            <a href="#todo">To-Do List</a>
+        </nav>
+
+        <p class="sidebar-footer">Stay focused. Keep growing.</p>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="dashboard">
+
+        <header class="welcome">
+            <div>
+                <h1>Good day! Welcome back.</h1>
+                <p>Your goals, your schedule, your progress.</p>
+            </div>
+            <div id="current-date"></div>
+        </header>
+
+        <!-- Overview Cards -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="total-tasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completed-tasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>My Targets</h3>
+                <p id="total-targets">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Progress</h3>
+                <p id="progress">0%</p>
+            </div>
+
+        </section>
+
+        <!-- Targets -->
+        <section class="section" id="targets">
+            <h2>My Targets</h2>
+
+            <div class="input-group">
+                <input type="text" id="target-input"
+                    placeholder="Enter a new goal...">
+                <button onclick="addTarget()">Add Target</button>
+            </div>
+
+            <ul id="target-list"></ul>
+        </section>
+
+        <!-- To Do List -->
+        <section class="section" id="todo">
+            <h2>My To-Do List</h2>
+
+            <div class="input-group">
+                <input type="text" id="task-input"
+                    placeholder="What needs to be done?">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="task-list"></ul>
+        </section>
+
+        <!-- Daily Schedule -->
+        <section class="section" id="schedule">
+            <h2>Daily Schedule</h2>
+
+            <div class="input-group">
+                <input type="time" id="schedule-time">
+                <input type="text" id="schedule-input"
+                    placeholder="Enter your activity">
+                <button onclick="addSchedule()">Add</button>
+            </div>
+
+            <ul id="schedule-list"></ul>
+        </section>
+
+        <!-- Notes -->
+        <section class="section" id="notes">
+            <h2>My Notes</h2>
+
+            <textarea id="notes-input"
+                placeholder="Write your thoughts and ideas here..."></textarea>
+
+            <p class="save-status" id="save-status">
+                Your notes will be saved automatically.
+            </p>
+        </section>
+
+        <footer>
+            <p>Made with focus and creativity | My Planner</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
